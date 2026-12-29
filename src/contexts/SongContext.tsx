@@ -4,6 +4,7 @@ import { createContext, ReactNode, useContext, useState } from "react";
 import merge from "lodash/merge";
 
 import { supabase } from "@/lib/supabase/client";
+import { getErrorMessage } from "@/lib/getErrorMessage";
 
 import { useError } from "./ErrorContext";
 import { useAuth } from "./AuthContext";
@@ -61,8 +62,8 @@ export function SongProvider({ children }: { children: ReactNode; }) {
             setSong(data as Song);
 
             return data as Song;
-        } catch (err: any) {
-            setError(err.message);
+        } catch (err: unknown) {
+            setError(getErrorMessage(err));
             setSong(null);
         } finally {
             setLoading(false);

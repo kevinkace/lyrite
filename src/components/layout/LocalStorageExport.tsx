@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import { Button, Spinner, Flex } from "@radix-ui/themes";
 import { Ghost } from "lucide-react";
 
@@ -82,6 +83,6 @@ export default function LocalStorageExport({
         </Flex> :
         <Flex gap="2" align="center" className={css.nonFound}>
             <Ghost/>
-            <p>No local data was found. See more info: <a href="/docs/support">Support</a>.</p>
+            <p>No local data was found. See more info: <Link href="/docs/support">Support</Link>.</p>
         </Flex>;
 }
