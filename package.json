@@ -39,7 +39,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "15.4.6",
+    "eslint-config-next": "16.5.3",
     "supabase": "^2.117.0",
     "typescript": "^5",
     "vite": "^6.4.6",
