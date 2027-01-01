@@ -13,8 +13,19 @@
 
 .lyrics {
     margin-top: 1em;
+    columns: var(--song-columns);
+    font-size: var(--song-font-size);
     transform-origin: bottom center;
     transition: transform 0.2s ease;
+
+    @media (max-width: 768px) {
+        columns: 2 !important;
+        font-size: min(var(--song-font-size), max(12px, calc(var(--song-font-size) * 0.75)), 24px);
+    }
+
+    @media (max-width: 600px) {
+        columns: 1 !important;
+    }
 }
 
 .lyricCard {

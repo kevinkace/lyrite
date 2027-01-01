@@ -115,8 +115,8 @@ export default function EditSong() {
             <div
                 className={css.lyrics}
                 style={{
-                    columns: song.style?.columns,
-                    fontSize : song.style?.fontSize,
+                    "--song-columns": song.style?.columns,
+                    "--song-font-size": `${song.style?.fontSize || 16}px`,
                     "--default-font-family": getfontFamilyCSS(song.style.fontFamily || ""),
                     "--hover-color": `var(--color-${selectedColor}-selected)`
                 } as React.CSSProperties}
