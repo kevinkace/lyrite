@@ -34,7 +34,7 @@
   "devDependencies": {
     "@eslint/eslintrc": "^3",
     "@playwright/test": "^1.58.2",
-    "@types/lodash": "^4.17.24",
+    "@types/lodash": "^4.17.28",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
